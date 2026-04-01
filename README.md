@@ -1,5 +1,8 @@
 # Growkar – Trade Diary System
 
+## Screenshots
+![Screenshot](IMG-20251006-WA0005.jpg)
+
 ## Description
 Growkar is a trading journal system designed to record, track, and analyze trades. It helps users improve decision-making and maintain trading discipline.
 
