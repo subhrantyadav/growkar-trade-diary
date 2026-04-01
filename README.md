@@ -1,16 +1,19 @@
 # Growkar – Trade Diary System
 
 ## Description
-A trading journal system to record, track, and analyze trades.
+Growkar is a trading journal system designed to record, track, and analyze trades. It helps users improve decision-making and maintain trading discipline.
 
 ## Features
-- Record trades  
-- Track profit/loss  
-- Maintain history  
+- Record trade entries  
+- Track profit and loss  
+- Maintain trading history  
 
 ## Technologies Used
-- Programming Language  
+- Programming Language (mention yours)  
 - DBMS / File Handling  
 
+## How It Works
+Users enter trade details, and the system stores and tracks performance over time.
+
 ## Purpose
-To improve trading discipline and decision-making.
+To help users analyze trades and improve strategies.
